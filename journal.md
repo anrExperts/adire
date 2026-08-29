@@ -1,6 +1,44 @@
 # Journal du projet À dire d’experts
 
+## 2 septembre 2025
+
+Réunion de travail Robert et Emmanuel
+
+- extraire les textes en txt
+- lexicographique
+- analyse textométrique [TXM](https://txm.gitpages.huma-num.fr/textometrie/) ou [Hyperbase](https://hyperbase.unice.fr)
+
+### Point sur les transcriptions
+
+- les fichiers transcrits par Sarah se trouvent dans le répertoire Git [transcriptions](https://github.com/anrExperts/transcriptions)
+- Robert a produit des transcriptions dans eScriptorium
+
+### Essai de conversion vers txt et première exploration avec Hyperbase
+
+base : expertstest --> manumanu
+
+- pb des espaces avant les `<pb>`
+- fréquence des mots accolés (transcription pour l’entraînement) --> peut être nécessaire de procéder à une correction du corpus pour faciliter l’analyse textuelle
+- métadonnées à traiter (dates, catégorie expertise)
+
+« nous LEM:avoir LEM:trouver »
+
+expression qui apparaît liée aux fosses d’aisances. Lié aux fouilles ?
+
+Villain plus de fosses aisances ?
+
+« mur mitoyen »
+
+Contextes associés au voisinage, aux maisons.
+
+Quirot plus mais peut être un pb de représentativité statistique. Mais en même temps le critère experts ne devrait pas être déterminant pour connaître le type d’affaires réalisées par les experts que l’on peut connaître par ailleurs. La catégorisation par experts devrait seulement être utile pour explorer des emplois de vocabulaire spécifiques.
+
+Besoin de déterminer un corpus de travail. Mélange-t-on le corpus des tiers expertise (qui présente sans doute des spécificités).
+
+Utilisation possible d’un grand modèle de langues pour normaliser les textes.
+
 ## 23 avril 2024
+
 - Révision de la segmentation
 - Z1J434d061 par Villain : il y a de ajouts en marge qui correspondent à des commentaires des descriptions faites dans le texte => ajout dans l'ontologie de MarginTextZone:commentary
 - Dans ce même pv : ajout de mots/corections qui précèdent une phrase, ex : " de panneaux de (fin de ligne) de verre (en marge) cassés (retour à la ligne)". Pour l'instant "de verre" est mis dans la MainZone et non dans une MarginZone. 
