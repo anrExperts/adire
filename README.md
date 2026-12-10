@@ -1,4 +1,4 @@
-# À dires et traits d’experts. Analyse du langage des procès-verbaux d’expertise du bâtiment du XVIIIe siècle : mots, discours et figures
+# À dires et traits d’experts. Analyse du langage des procès-verbaux d’expertise du bâtiment du XVIII^e^ siècle : mots, discours et figures
 
 Répertoire de travail du projet de recherche spontané soutenu par l’Institut des Études et de la Recherche sur le Droit et la Justice
 
